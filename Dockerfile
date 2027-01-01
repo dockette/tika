@@ -1,4 +1,4 @@
-ARG TIKA_VERSION=3.3.1.0
+ARG TIKA_VERSION=3.4.0.0
 
 FROM apache/tika:${TIKA_VERSION}-full
 

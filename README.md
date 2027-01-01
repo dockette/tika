@@ -23,7 +23,7 @@ image adds 20 languages and turns OCR on.
 
 ## Features
 
-- Apache Tika `3.3.1.0` on the upstream `-full` image (Tesseract 5, GDAL, ImageMagick)
+- Apache Tika `3.4.0.0` on the upstream `-full` image (Tesseract 5, GDAL, ImageMagick)
 - 20 Tesseract languages and `osd`, see the table below
 - OCR on by default, tuned for scanned PDFs ([tika-config.xml](tika-config.xml))
 - Prometheus JVM metrics on `:9464/metrics` ([jmx_exporter](https://github.com/prometheus/jmx_exporter) `1.7.0`)
@@ -94,12 +94,12 @@ restarts (OOM or timeout), `process_start_time_seconds` changes.
 
 | Version | Release |
 |---------|---------|
-| `dockette/tika:3.3.1.0-YYYY.MM.DD` | release `YYYY.MM.DD` |
-| `dockette/tika:3.3.1.0` | latest release |
+| `dockette/tika:3.4.0.0-YYYY.MM.DD` | release `YYYY.MM.DD` |
+| `dockette/tika:3.4.0.0` | latest release |
 | `dockette/tika:YYYY.MM.DD` | release `YYYY.MM.DD` |
 | `dockette/tika:latest` | latest build of `master` |
 
-All versions build on `apache/tika:3.3.1.0-full`. Releases are listed on [GitHub](https://github.com/dockette/tika/releases).
+All versions build on `apache/tika:3.4.0.0-full`. Releases are listed on [GitHub](https://github.com/dockette/tika/releases).
 
 ## Development
 
